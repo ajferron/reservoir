@@ -2,11 +2,12 @@
   "files": [],
   "references": [
     { "path": "./tsconfig.app.json" },
-    { "path": "./tsconfig.node.json" }
-],
-"compilerOptions": {
+    { "path": "./tsconfig.node.json" },
+    { "path": "./functions/tsconfig.json" }
+  ],
+  "compilerOptions": {
     "types": [
-        "./worker-configuration.d.ts"
+      "./worker-configuration.d.ts"
     ]
-}
+  }
 }
